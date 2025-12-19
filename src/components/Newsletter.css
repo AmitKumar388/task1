@@ -1,0 +1,80 @@
+.newsletter {
+  background-color: #2a7bf6;
+  height: 100px;
+  padding: 20px 0;
+}
+
+.newsletter-container {
+  width: 90%;
+  margin-top: 1%;
+  margin-left:5%;
+  display: flex;
+  font-size:700px;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+}
+
+/* LEFT MENU */
+.newsletter-left {
+  display: flex;
+  gap: 25px;
+  font-size: 14px;
+}
+
+.newsletter-left span {
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.newsletter-left span:hover {
+  opacity: 0.8;
+}
+
+/* RIGHT FORM */
+.newsletter-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.subscribe-text {
+  font-size: 14px;
+  margin-right: 10px;
+}
+
+.newsletter-right input {
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+  width: 200px;
+}
+
+.newsletter-right button {
+  padding: 8px 16px;
+  border-radius: 4px;
+  border: none;
+  background-color: white;
+  color: #2a7bf6;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.newsletter-right button:hover {
+  background-color: #e9f1ff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .newsletter-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .newsletter-left {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

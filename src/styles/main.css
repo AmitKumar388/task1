@@ -1,0 +1,111 @@
+* { margin:0; padding:0; box-sizing:border-box; font-family:Arial; }
+
+html { scroll-behavior: smooth; }
+
+.navbar {
+  display:flex;
+  justify-content:space-between;
+  padding:20px 60px;
+  background:#fff;
+  
+  position:sticky;
+  top:0;
+}
+
+.navbar ul { 
+  display:flex; 
+  gap:50px; 
+  font-size: 18px;
+  font-weight: bold;
+  list-style:none;
+}
+
+.navbar button {
+  background:orange; 
+  border:none; 
+  width: 60px;
+  height: 30px;
+  border-radius: 10px;
+} 
+
+.navbar a{
+  text-decoration: none;
+  color: black;
+}
+
+.hero-bg {
+  height: 90vh;
+  background-image: url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d");
+  background-size: cover;       /* no blur */
+  background-position: center;  /* no cut */
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 0 8%;
+  justify-content:space-between;
+  padding:80px;
+}
+
+
+.hero-bg .hero-text h1{
+  color: white;
+  font-size: 100px;
+}
+.hero-bg .hero-text p{
+  color: grey;
+  font-size: 30px;
+}
+.hero-form {
+  background:#2f3e6c;
+  padding:40px;
+  border-radius:8px;
+  width:350px;
+}
+
+.hero-form input {
+  width:100%;
+  margin:8px 0;
+  padding:10px;
+  border-radius:7px;
+}
+.hero-form h3{
+  color: white;
+  align-items: center;
+  margin-bottom: 7px;
+  font-size:20px;
+  margin-left:15px;
+}
+.hero-form button {
+  background:orange;
+  color:white;
+  width:100%;
+  margin-top : 5px;
+  padding:10px;
+  border-radius:7px;
+  cursor: pointer;
+}
+.hero-form button:hover{
+  background: green;
+  cursor: pointer;
+}
+
+.why, .projects, .clients {
+  padding:80px;
+  text-align:center;
+}
+
+.why-box, .project-grid, .client-grid {
+  display:flex;
+  gap:20px;
+  justify-content:center;
+  margin-top:30px;
+}
+
+.card {
+  padding:30px;
+  background:#f1f4ff;
+  border-radius:8px;
+  width:200px;
+}
+
+
